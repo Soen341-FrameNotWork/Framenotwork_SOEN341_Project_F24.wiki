@@ -1,5 +1,5 @@
 ## Questions:
-- What is the identified problem (proposed solution)
+- What is the identified problem (proposed solution)?
 
 ## Goals:
 ### Core features
