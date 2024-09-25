@@ -1,3 +1,6 @@
+## Questions:
+- What is the identified problem (proposed solution)
+
 ## Goals:
 ### Core features
 - Implement a student and instructor login system with roles
