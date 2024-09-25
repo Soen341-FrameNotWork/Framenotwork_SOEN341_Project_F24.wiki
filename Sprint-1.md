@@ -1,5 +1,7 @@
 ## Questions:
 - What is the identified problem (proposed solution)?
+- What do they want with Project?
+- Verify with TA > README, Issues, wiki
 
 ## Goals:
 ### Core features
