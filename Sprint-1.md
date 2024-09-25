@@ -1,1 +1,1 @@
-### Summary of accomplishments:
+### Summary of accomplishments
