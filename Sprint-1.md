@@ -14,10 +14,19 @@
 - Meeting minutes
 
 ## To-do:
+### Documentation
 - README file > add roles, installation procedures, identified problems and proposed solution
 - Finalize user stories in Github's issues
 - Finalize the sprint planning in Google sheets + task break down
 - Write the log of contributions
+- Finalize meeting minutes
+
+### Coding
+- Database 
+- Create web page for after signing in
+- Instructor team creation
+- Instructor assign students to teams
 
 ## Summary of accomplishments
-* Create a login page for both students and instructors
+- Created the web sign-in page for both students and instructors
+- Created the web sign-up page for both students and instructors
