@@ -1,8 +1,3 @@
-## Questions:
-- What is the identified problem (proposed solution)?
-- What do they want with Project?
-- Verify with TA > README, Issues, wiki
-
 ## Goals:
 ### Core features
 - Implement a student and instructor login system with roles
@@ -27,11 +22,15 @@
 - Finalize meeting minutes
 
 ### Coding
-- Database 
-- Create web page for after signing in
 - Instructor team creation
 - Instructor assign students to teams
 
 ## Summary of accomplishments
 - Created the web sign-in page for both students and instructors
 - Created the web sign-up page for both students and instructors
+- Database set up and working, users can now log in successfully with their credentials
+- Created the web page for after logging in for both students and instructors
+
+## Plans for next sprint
+- Set up redirects and sessions
+- Aesthetic enhancements if time permits
