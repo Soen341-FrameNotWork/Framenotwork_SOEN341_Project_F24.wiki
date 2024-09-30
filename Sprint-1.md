@@ -13,24 +13,18 @@
 - Detailed log of contributions
 - Meeting minutes
 
-## To-do:
-### Documentation
-- README file > add roles, installation procedures, identified problems and proposed solution
-- Finalize user stories in Github's issues
-- Finalize the sprint planning in Google sheets + task break down
-- Write the log of contributions
-- Finalize meeting minutes
-
-### Coding
-- Instructor team creation
-- Instructor assign students to teams
-
 ## Summary of accomplishments
+- Github and documentation set up (task planning, wiki, project, README file)
 - Created the web sign-in page for both students and instructors
 - Created the web sign-up page for both students and instructors
 - Database set up and working, users can now log in successfully with their credentials
 - Created the web page for after logging in for both students and instructors
 
 ## Plans for next sprint
+- Instructor team creation
+- Instructor assigns students to teams
 - Set up redirects and sessions
 - Aesthetic enhancements if time permits
+
+
+Time taken to make the wiki: 2h
